@@ -1,0 +1,268 @@
+
+/* Container Background */
+.register-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8f5e9;
+    font-family: Arial, sans-serif;
+    padding: 25px;
+}
+
+/* Form Card */
+.register-form {
+    background: #fffdf5;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(25, 25, 112, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+.register-form h2 {
+    text-align: center;
+    color: #191970;
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #55556f;
+    font-size: 14px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d5d2c4;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 14px;
+    background-color: #fffdf5;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #191970;
+}
+
+/* Buttons Side-by-Side */
+.button-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    width: 100%;
+    align-items: stretch;
+}
+
+.button-group button {
+    flex: 1;
+    height: 45px;
+    margin: 0;
+    padding: 0 12px;
+    box-sizing: border-box;
+    background-color: #fffdf5;
+    color: #191970;
+    border: 1px solid #191970;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.button-group button:hover {
+    background-color: #191970;
+    color: #f3e5ab;
+    box-shadow: 0 4px 10px rgba(25, 25, 112, 0.15);
+}
+
+.button-group button:active {
+    transform: scale(0.98);
+}
+
+.button-group .register-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Messages */
+.error-msg {
+    color: #d9534f;
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.success-msg {
+    color: #28a745;
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Role Screen */
+.role-screen {
+    width: 100%;
+    max-width: 750px;
+    text-align: center;
+    background: #fffdf5;
+    padding: 45px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(25, 25, 112, 0.1);
+}
+
+.role-screen h1 {
+    color: #191970;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.role-screen > p {
+    color: #77776f;
+    margin-bottom: 35px;
+    font-size: 15px;
+}
+
+/* Role Options */
+.role-options {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.role-option {
+    flex: 1;
+    padding: 35px 20px;
+    background: #fffdf5;
+    border: 1px solid #e5dfc9;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.role-option:hover {
+    border-color: #191970;
+    background-color: #f3e5ab;
+    transform: translateY(-3px);
+}
+
+.role-option h2 {
+    color: #191970;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.role-option p {
+    color: #77776f;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.role-option button {
+    background-color: #191970;
+    color: #f3e5ab;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.role-option button:hover {
+    background-color: #292979;
+}
+
+/* Selected Role */
+.selected-role {
+    color: #8c793d;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+/* Textarea */
+.input-group textarea {
+    width: 100%;
+    min-height: 80px;
+    padding: 12px;
+    border: 1px solid #d5d2c4;
+    border-radius: 6px;
+    outline: none;
+    resize: vertical;
+    font-family: Arial, sans-serif;
+    background: #fffdf5;
+}
+
+.input-group textarea:focus {
+    border-color: #191970;
+}
+
+/* Select */
+.input-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d5d2c4;
+    border-radius: 6px;
+    background: #fffdf5;
+    color: #191970;
+    outline: none;
+}
+
+.input-group select:focus {
+    border-color: #191970;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .role-screen {
+        padding: 25px 18px;
+    }
+
+    .role-options {
+        flex-direction: column;
+    }
+
+    .role-option {
+        padding: 25px 15px;
+    }
+
+    .register-form {
+        padding: 22px;
+    }
+}
+
+.back-btn {
+    width: 200px;
+    padding: 12px 18px;
+    margin-top: 12px;
+    background-color: transparent;
+    color: #191970;
+    border: 1px solid #191970;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+    background-color: #191970;
+    color: #F3E5AB;
+    box-shadow: 0 4px 10px rgba(25, 25, 112, 0.15);
+}
+
+.back-btn:active {
+    transform: scale(0.98);
+}
+
+
